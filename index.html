@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<nav class="navbar bg-white">
+  <div class="container-fluid d-flex align-items-center gap-2">
+
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="/">
+      <i class="fa-solid fa-utensils text-white logo-icon" aria-hidden="true"></i>
+      <div class="brand-text">
+        <h1 class="text-black fw-medium fs-4 mb-0" id="">What's For Dinner</h1>
+        <span class="text-muted small">Your daily meal inspiration</span>
+      </div>
+    </a>
+
+    <div class="nav-actions d-flex align-items-center gap-1 ms-auto icon">
+      <button class="btn p-2" aria-label="Saved Recipes">
+        <i class="fa-regular fa-bookmark"></i>
+      </button>
+      <button class="btn p-2" aria-label="Recent">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+      </button>
+      <button class="btn p-2" aria-label="Settings">
+        <i class="fa-solid fa-gear"></i>
+      </button>
+      <img src="./img/avatar-4.jpg" alt="Profile" class="avatar rounded-circle" style="  width: 40px;
+  height: 40px;
+  object-fit: cover;">
+    </div>
+
+  </div>
+</nav>
+
+
+
+<section class=" mt-4 ">
+<div class="container bg-white">
+  <div class="row">
+    <div class="col-lg-5 position-relative p-0">
+      <img class="w-100 h-100 object-fit-cover " src="./img/photo-1585032226651-759b368d7246 (1).jpg" alt="Vegetable Curry" id="img">
+
+      <div class="d-flex align-items-center gap-2 bg-white position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+        <i class="fa-solid fa-star text-warning"></i>
+        <h6 class="m-0 text-black" id="span">4.6 <span class="text-muted fw-normal">(289 reviews)</span></h6>
+      </div>
+
+      <div class="position-absolute bottom-0 start-0 end-0 m-3 p-3 rounded-4 bg-light">
+        <div class="row text-center">
+          <div class="col">
+            <i class="fa-regular fa-clock prepcol fs-4"></i>
+            <h6 class="text-muted mb-0 mt-1" >Prep Time</h6>
+            <strong id="time">20 min</strong>
+          </div>
+          <div class="col">
+            <i class="fa-solid fa-fire-burner prepcolo fs-4"></i>
+            <h6 class="text-muted mb-0 mt-1">Cook Time</h6>
+            <strong id="cooktime">30 min</strong>
+          </div>
+          <div class="col">
+            <i class="fa-solid fa-users prepcolor fs-4"></i>
+            <h6 class="text-muted mb-0 mt-1">Servings</h6>
+            <strong id="people">4 people</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-7">
+    
+    <div class="d-flex gap-2 mb-3 mt-3">
+    <span class="tag tag-easy">Easy</span>
+    <span class="tag tag-asian">Asian</span>
+  </div>
+   <div class="d-flex justify-content-between align-items-start">
+    <div>
+      <h1 class="fw-bold mb-1" id="recipeName">Vegetable Curry</h1>
+      <p class="text-muted fs-5 mb-0" id="recipeDescription">Hearty vegetarian curry with coconut milk</p>
+    </div>
+    <div class="d-flex gap-2">
+      <button class="icon-btn"><i class="fa-solid fa-bookmark"></i></button>
+      <button class="icon-btn"><i class="fa-solid fa-share-nodes"></i></button>
+    </div>
+  </div>
+
+<div class="warn-box d-flex align-items-center gap-3 my-4 p-3">
+    <i class="fa-solid fa-triangle-exclamation fs-4"></i>
+    <div>
+      <h6 class="fw-bold mb-1">Extended Preparation Time</h6>
+      <p class="mb-0">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+    </div>
+  </div>
+
+<ul class="nav nav-tabs recipe-tabs nav-justified" id="recipeTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients" type="button" role="tab">
+        <i class="fa-solid fa-list-check me-2"></i>Ingredients
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions" type="button" role="tab">
+        <i class="fa-solid fa-book-open me-2"></i>Instructions
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="tab">
+        <i class="fa-solid fa-chart-pie me-2"></i>Nutrition
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips" type="button" role="tab">
+        <i class="fa-solid fa-lightbulb me-2"></i>Chef's Tips
+      </button>
+    </li>
+  </ul>
+
+  <div class="tab-content mt-4">
+
+    
+    <div class="tab-pane fade show active" id="ingredients" role="tabpanel">
+      <ul class="list-unstyled ingredients-list mb-0" id="ingredientsList">
+     
+        <li id="1"><span class="num">1</span>2 potatoes, cubed</li>
+        <li  id="2"><span class="num">2</span>1 cauliflower, florets</li>
+        <li id="3"><span class="num">3</span>2 carrots, sliced</li>
+        <li id="4"><span class="num">4</span>1 can chickpeas</li>
+        <li id="5"><span class="num">5</span>400ml coconut milk</li>
+        <li id="6"><span class="num">6</span>3 tablespoons curry powder</li>
+        <li id="7"><span class="num">7</span>1 onion, diced</li>
+        <li  id="8"><span class="num">8</span>3 cloves garlic, minced</li>
+        <li id="9"><span class="num">9</span>Fresh spinach</li>
+      </ul>
+    
+    </div>
+  
+    <!-- Instructions -->
+    <div class="tab-pane fade" id="instructions" role="tabpanel">
+       <ul class="list-unstyled ingredients-list mb-0" id="instructionsList">
+        <li id=""><span class="num">1</span>
+
+Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.</li>
+        <li><span class="num">2</span>
+Add potatoes and carrots, cook for 5 minutes.</li>
+        <li><span class="num">3</span>Pour in coconut milk and 1 cup water. Bring to simmer.</li>
+        <li><span class="num">4</span>Add cauliflower and chickpeas. Cook for 20 minutes until vegetables are tender.</li>
+        <li><span class="num">5</span>
+Stir in fresh spinach and cook until wilted.</li>
+        <li><span class="num">6</span>
+Serve hot over basmati rice or with naan bread</li>
+     
+      </ul>
+    </div>
+  
+     <!-- Nutrition -->
+<div class="tab-pane fade" id="nutrition" role="tabpanel">
+  <div class="row g-3" id="NutritionList ">
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-orange"><i class="fa-solid fa-fire-flame-curved"></i></div>
+        <span class="nutri-name">Calories</span>
+        <strong class="nutri-value">380 kcal</strong>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-blue"><i class="fa-solid fa-dumbbell"></i></div>
+        <span class="nutri-name">Protein</span>
+        <strong class="nutri-value">14g</strong>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-yellow"><i class="fa-solid fa-wheat-awn"></i></div>
+        <span class="nutri-name">Carbohydrates</span>
+        <strong class="nutri-value">48g</strong>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-red"><i class="fa-solid fa-droplet"></i></div>
+        <span class="nutri-name">Fat</span>
+        <strong class="nutri-value">16g</strong>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-green"><i class="fa-solid fa-seedling"></i></div>
+        <span class="nutri-name">Fiber</span>
+        <strong class="nutri-value">12g</strong>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="nutri-card">
+        <div class="nutri-icon bg-pink"><i class="fa-solid fa-cube"></i></div>
+        <span class="nutri-name">Sodium</span>
+        <strong class="nutri-value">480mg</strong>
+      </div>
+    </div>
+
+  </div>
+
+    </div>
+
+ <!-- Chef's Tips -->
+<div class="tab-pane fade" id="tips" role="tabpanel">
+  <div class="d-flex flex-column gap-3" id="TipsList">
+
+    <div class="tip-card">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Add vegetables in order of cooking time needed</span>
+    </div>
+
+    <div class="tip-card">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Adjust curry powder amount to taste</span>
+    </div>
+
+    <div class="tip-card">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Use full-fat coconut milk for creamier curry</span>
+    </div>
+
+    <div class="tip-card">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Add protein like tofu or paneer if desired</span>
+    </div>
+
+  </div>
+</div>
+  </div>
+    <hr class="mt-2 text-muted">
+  <button class=" btn-main  mt-3 p-2 FS-3 mb-2 " id="newRecipeBtn">
+    <i class="fa-solid fa-arrows-rotate"></i>
+    Try Another Resipe
+  </button>
+</div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+     <script src="./JS/bootstrap.bundle.min.js"></script>
+     <script src="./js/script.js"></script>
+     
+</body>
+</html>
